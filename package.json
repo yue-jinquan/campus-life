@@ -1,0 +1,17 @@
+{
+  "name": "campus-life",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "description": "我的大学 Campus Life — 校园生活 PWA（课程表 / 日程待办 / 社团 / 今天吃什么）",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

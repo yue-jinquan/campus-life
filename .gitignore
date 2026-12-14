@@ -1,0 +1,18 @@
+# 依赖与缓存
+node_modules/
+.wrangler/
+*.log
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地诊断与临时脚本（不入库）
+_diag/
+_fixdata.mjs
+
+# 注意：dist/ 是故意提交的，云端可以只用它托管，也可以重新构建
+
+# 个人数据快照不入库（真实课表/待办/社团）
+data/
